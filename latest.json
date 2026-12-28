@@ -22,9 +22,16 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 79,
-  "name": "8.2",
+  "code": 80,
+  "name": "8.3",
   "whats": [
+   [
+    "8.3",
+    [
+     "Nearby: see each other in the lobby when you’re on the same Wi-Fi. Step on the pink tile to turn it on",
+     "A color room for your planets, down the path from the lobby floor"
+    ]
+   ],
    [
     "8.2",
     [
@@ -54,9 +61,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798465665112/game-8.2.apk",
-  "size": 14914315,
-  "sha": "18980b0540db370581deab40ae187b99f2e250915155a2571078be4dc7c8b000",
-  "note": "Let's go, release!"
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798467231618/game-8.3.apk",
+  "size": 14922507,
+  "sha": "27860080f83d0234d229a531085cd11414a5fb60fa2914463cabf5636658e5c3",
+  "note": "Multiplayer and Planet Colors"
  }
 }
