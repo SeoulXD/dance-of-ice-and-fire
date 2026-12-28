@@ -22,9 +22,23 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 85,
-  "name": "8.8",
+  "code": 87,
+  "name": "9.0",
   "whats": [
+   [
+    "9.0",
+    [
+     "If the official levels ended up loose in your editor, they go back to their place on the path, and that can’t happen the same way again",
+     "Spectate: watch someone nearby play, with the song right where it is for them. It’s in the level’s menu, and in the editor while you edit together",
+     "The cat can mark the hardest part of your level while you edit, and tell you if it’s too hard for the rest. It’s in Look and sound"
+    ]
+   ],
+   [
+    "8.9",
+    [
+     "Level history only shows your own levels, without the official ones and without every tutorial"
+    ]
+   ],
    [
     "8.8",
     [
@@ -99,9 +113,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798477697717/game-8.8.apk",
-  "size": 14947083,
-  "sha": "d9c4a6cef858bc14580a37992fb8a8f892cd9ca382fb20510874aaa9ea9bac67",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798482800057/game-9.0.apk",
+  "size": 14951179,
+  "sha": "e522ae3348af2deb5fb9250391803b95926998f5c9bd810805d11c0f58fa33f5",
   "note": ""
  }
 }
