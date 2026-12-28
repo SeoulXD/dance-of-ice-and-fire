@@ -22,9 +22,18 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 83,
-  "name": "8.6",
+  "code": 84,
+  "name": "8.7",
   "whats": [
+   [
+    "8.7",
+    [
+     "Host one of your own levels: on the same Wi-Fi, others can join and play it with you",
+     "Hosted levels stand on their own strip, up from the middle of the lobby floor",
+     "Playing on the same spot, the other player’s planets are hidden",
+     "You can leave the update page while it downloads, and it waits until you’ve saved"
+    ]
+   ],
    [
     "8.6",
     [
@@ -82,9 +91,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798470984995/game-8.6.apk",
-  "size": 14926603,
-  "sha": "1fad49df49daf6549d71cf946f410e983a031f5ba4d97d89d73ebffcbbc31d91",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798474420243/game-8.7.apk",
+  "size": 14934795,
+  "sha": "358dd0858f09b53f1ffef4ceb7b922e0f34ec8da5a53a84709e7d92c1d93d244",
   "note": ""
  }
 }
