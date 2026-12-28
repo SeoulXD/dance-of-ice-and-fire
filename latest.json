@@ -22,9 +22,15 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 82,
-  "name": "8.5",
+  "code": 83,
+  "name": "8.6",
   "whats": [
+   [
+    "8.6",
+    [
+     "Nearby: the others’ planets take turns again when they walk, just like yours"
+    ]
+   ],
    [
     "8.5",
     [
@@ -76,9 +82,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798469485868/game-8.5.apk",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798470984995/game-8.6.apk",
   "size": 14926603,
-  "sha": "0bb2b4adc88aeecaddd746cf32a7cd6042deecad6883ebfe15296dd8396ca796",
+  "sha": "1fad49df49daf6549d71cf946f410e983a031f5ba4d97d89d73ebffcbbc31d91",
   "note": ""
  }
 }
