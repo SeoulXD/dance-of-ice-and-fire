@@ -22,9 +22,24 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 80,
-  "name": "8.3",
+  "code": 82,
+  "name": "8.5",
   "whats": [
+   [
+    "8.5",
+    [
+     "Nearby: play official levels together. You see each other’s planets in the level, fainter the closer they are",
+     "Join: when someone is in an official level, open its menu to start right where they are",
+     "A tag on the level’s picture shows who is in it and how far they are"
+    ]
+   ],
+   [
+    "8.4",
+    [
+     "Nearby: you can follow each other everywhere in the lobby. On the level paths they turn see-through, and a marker shows where they are when they’re off the screen",
+     "The color room can always be seen from the lobby floor"
+    ]
+   ],
    [
     "8.3",
     [
@@ -61,9 +76,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798467231618/game-8.3.apk",
-  "size": 14922507,
-  "sha": "27860080f83d0234d229a531085cd11414a5fb60fa2914463cabf5636658e5c3",
-  "note": "Multiplayer and Planet Colors"
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798469485868/game-8.5.apk",
+  "size": 14926603,
+  "sha": "0bb2b4adc88aeecaddd746cf32a7cd6042deecad6883ebfe15296dd8396ca796",
+  "note": ""
  }
 }
