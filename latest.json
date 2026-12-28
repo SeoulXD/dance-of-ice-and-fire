@@ -1,0 +1,62 @@
+{
+ "levels": {
+  "made": 1798465653833,
+  "list": [
+   {
+    "id": "my57sgple1mjz",
+    "title": "Stochatstic",
+    "h": "1ih46ishz2uz",
+    "v": 10
+   },
+   {
+    "id": "my6q8g9on45nc",
+    "title": "Bee.",
+    "h": "1k603ye8errsx",
+    "v": 10
+   }
+  ],
+  "past": {},
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798465665112/levels.zip",
+  "size": 14484453,
+  "sha": "7e7a4673c6b9bf8e00919456e262f40cec11dbecb6f5da87324637284e9f39cc",
+  "note": "Let's go, release!"
+ },
+ "app": {
+  "code": 79,
+  "name": "8.2",
+  "whats": [
+   [
+    "8.2",
+    [
+     "Updates now arrive in the game. When the bell has a dot, tap it and press Update",
+     "Every official level has a version number, starting at v1.0",
+     "A What’s new button next to the bell, with everything each update added"
+    ]
+   ],
+   [
+    "7.8",
+    [
+     "The first official levels, Stochatstic and Bee., each with its own tutorials"
+    ]
+   ],
+   [
+    "7.7",
+    [
+     "Three paths in the lobby: official levels on top, featured in the middle, your own at the bottom"
+    ]
+   ],
+   [
+    "7.6",
+    [
+     "Your best run shows on each level, and skulls mark where you keep dying",
+     "Loop a part to practice it, or let it build up speed",
+     "A tile that takes you straight to the hardest part of a level"
+    ]
+   ]
+  ],
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798465665112/game-8.2.apk",
+  "size": 14914315,
+  "sha": "18980b0540db370581deab40ae187b99f2e250915155a2571078be4dc7c8b000",
+  "note": "Let's go, release!"
+ }
+}
