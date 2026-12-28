@@ -22,9 +22,39 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 87,
-  "name": "9.0",
+  "code": 91,
+  "name": "9.4",
   "whats": [
+   [
+    "9.4",
+    [
+     "Publishing keeps trying by itself when GitHub is having trouble"
+    ]
+   ],
+   [
+    "9.3",
+    [
+     "Updates are much smaller: the app is under 1 MB, and only levels that changed are downloaded"
+    ]
+   ],
+   [
+    "9.2",
+    [
+     "Lobby: Official, Featured and Custom buttons take you straight to that path",
+     "Lobby: on a path, the arrows hop from level to level. Left from the first one goes back to the middle",
+     "Lobby: a home button to get back to the middle from anywhere",
+     "Edit Together: whoever has control keeps it, even while the host is off playing or editing something else"
+    ]
+   ],
+   [
+    "9.1",
+    [
+     "Edit Together: whoever was invited can ask for control, once a minute, and the host answers with Give or Not now",
+     "Spectate: tap a reaction and it pops up for the player: thumbs up, so close, laughing, pensive, worried or tada",
+     "Edit Together: pressing Save on the invited side sends the host a small reminder to save",
+     "The bar that shows who is editing is smaller"
+    ]
+   ],
    [
     "9.0",
     [
@@ -113,9 +143,90 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798482800057/game-9.0.apk",
-  "size": 14951179,
-  "sha": "e522ae3348af2deb5fb9250391803b95926998f5c9bd810805d11c0f58fa33f5",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798501969865/game-9.4.apk",
+  "size": 471754,
+  "sha": "f43f2afa6eaff8a9a446c410506a757081078dc66b023ec65e3c066b527c78fa",
+  "note": ""
+ },
+ "sets": {
+  "made": 1798501966891,
+  "list": [
+   {
+    "id": "my57sgple1mjz",
+    "title": "Stochatstic",
+    "h": "1ih46ishz2uz",
+    "v": 10,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798465665112/levels.zip",
+      "size": 14484453,
+      "sha": "7e7a4673c6b9bf8e00919456e262f40cec11dbecb6f5da87324637284e9f39cc"
+     }
+    ]
+   },
+   {
+    "id": "my7rajmimsxyh",
+    "title": "EndleSSStation",
+    "h": "1tprg3r1goap3h",
+    "v": 10,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p1.bin",
+      "size": 1048576,
+      "sha": "498d9bf21ba5dad0c75facddc868e9142a2a9f02f06105d83c3cc3bb67fac684"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p2-7.bin",
+      "size": 1048576,
+      "sha": "cd4128bbc27bfa434d71bab6fd8ecddfb84a1d8642623e68b4c91060cee4d0cf"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p3.bin",
+      "size": 1048576,
+      "sha": "f5cff2bb24ebab4a9cd1efab00abbede5581cf4ad99931eed605d8647e3d63c2"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p4.bin",
+      "size": 1048576,
+      "sha": "14d6ad44414e7f093b7d8c546fc895ce4fa0538dfbb6359395eed728e5920437"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p5.bin",
+      "size": 1048576,
+      "sha": "e7deaaa316833e21fbd267854a775cb0a73b2524681c4bb53d055b32b51d82c1"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798501969865/level-my7rajmimsxyh-p6.bin",
+      "size": 1048576,
+      "sha": "053ba2679c23d847133b70dea67b29ef6fd8924aee838d209c1d026950fc6b89"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798501969865/level-my7rajmimsxyh-p7.bin",
+      "size": 1048576,
+      "sha": "442eafe97906836182637e647bfa784c2b814edd862c024af656b72a2ed4979b"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798501969865/level-my7rajmimsxyh-p8.bin",
+      "size": 93773,
+      "sha": "58e60905fb98bbce359343291aab060a4a86f43724e7a33078697d710eebe52f"
+     }
+    ]
+   },
+   {
+    "id": "my6q8g9on45nc",
+    "title": "Bee.",
+    "h": "1k603ye8errsx",
+    "v": 10,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798465665112/levels.zip",
+      "size": 14484453,
+      "sha": "7e7a4673c6b9bf8e00919456e262f40cec11dbecb6f5da87324637284e9f39cc"
+     }
+    ]
+   }
+  ],
+  "past": {},
   "note": ""
  }
 }
