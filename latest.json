@@ -22,9 +22,17 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 84,
-  "name": "8.7",
+  "code": 85,
+  "name": "8.8",
   "whats": [
+   [
+    "8.8",
+    [
+     "Edit together: host a level, open it in the editor, and invite someone from the menu",
+     "One person edits and the other can playtest from any tile, and you see each other the whole time",
+     "Allow copying lets someone make a remix, which always credits the original"
+    ]
+   ],
    [
     "8.7",
     [
@@ -91,9 +99,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798474420243/game-8.7.apk",
-  "size": 14934795,
-  "sha": "358dd0858f09b53f1ffef4ceb7b922e0f34ec8da5a53a84709e7d92c1d93d244",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798477697717/game-8.8.apk",
+  "size": 14947083,
+  "sha": "d9c4a6cef858bc14580a37992fb8a8f892cd9ca382fb20510874aaa9ea9bac67",
   "note": ""
  }
 }
