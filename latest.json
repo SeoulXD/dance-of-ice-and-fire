@@ -22,9 +22,55 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 96,
-  "name": "9.9",
+  "code": 102,
+  "name": "10.5",
   "whats": [
+   [
+    "10.5",
+    [
+     "New effect: Blackout. At 100% the whole level goes black and stays that way, on the last tile too",
+     "Flash: choose how long it lasts before it fades, or let it never fade",
+     "Darker and Color wash cover everything at 100%"
+    ]
+   ],
+   [
+    "10.4",
+    [
+     "Presets: Combine makes several into one, in the order you tap them",
+     "Presets: change many at once, like how late they start. Tap Change, then Several"
+    ]
+   ],
+   [
+    "10.3",
+    [
+     "Presets: long names fit on their buttons"
+    ]
+   ],
+   [
+    "10.2",
+    [
+     "Presets that use the same effect, or both move the camera, can be on one tile together"
+    ]
+   ],
+   [
+    "10.1",
+    [
+     "Effects are much lighter on phones, above all old TV, VHS, night vision and film grain",
+     "Camera and effect tiles have icons, on the tiles and on the timeline, and a list on the Effects page takes you to any of them",
+     "Camera feel: one move for each landing, from smooth to sharp, with a curve of your choice",
+     "The tile a camera stays on is ringed, and you can tap a tile to choose it",
+     "Tap preview, in the menu: tap a tile, shape or text to see its effects and moves play",
+     "New effect: Black sobel, where only the edges light up",
+     "Turning goes in steps of 5 degrees"
+    ]
+   ],
+   [
+    "10.0",
+    [
+     "Camera follow: choose what the camera follows, how fast, in which direction and how far it looks ahead, or lock it on. It can also go to a tile, back to the start, or stay where it is",
+     "Camera settings play with the planets while you change them, and on the start tile they set how the level begins"
+    ]
+   ],
    [
     "9.9",
     [
@@ -195,14 +241,52 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798528107718/game-9.9-2.apk",
-  "size": 508618,
-  "sha": "5b2189e449c6ffc1f9aade54a587a5b8ec1e86044bdb7d723192685909988d63",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/game-10.5.apk",
+  "size": 520906,
+  "sha": "e01df3b5b0f9a0c51f4f71ab1cd8e9b1921143590686e8ea64fdc162cac2d616",
   "note": ""
  },
  "sets": {
-  "made": 1798501966891,
+  "made": 1798566194086,
   "list": [
+   {
+    "id": "my8asx4u14oaz",
+    "title": "Gone In The Morning",
+    "h": "pmevmy1p4wy9x",
+    "v": 10,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p1.bin",
+      "size": 1048576,
+      "sha": "800f1924e5daeca05e8db44a939175861518dd415e8cb0c5d4e8cd4405b4abd7"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p2.bin",
+      "size": 1048576,
+      "sha": "f139c96ce94b06e5dab208888eeaaa2e263c5517679a2a60c25a6155593f8439"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p3.bin",
+      "size": 1048576,
+      "sha": "bcf166452b0e69c04c978b19d722df2ba902514d817455f12aa29bd253e58076"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p4.bin",
+      "size": 1048576,
+      "sha": "8d1afe8708e92e124b700691c23c4f87aea0b015b4f928f688eaad629c682878"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p5.bin",
+      "size": 1048576,
+      "sha": "73cbbc8ab7d2f962668e80d591407043ab91cc7c4ef55b2c70fe116ffe27fc4a"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p6.bin",
+      "size": 184041,
+      "sha": "fbe3d82ca1ff4edf124b89d7609e972258f5faa6e0d5badf5c2eee4d8a6281a0"
+     }
+    ]
+   },
    {
     "id": "my57sgple1mjz",
     "title": "Stochatstic",
