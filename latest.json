@@ -22,9 +22,16 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 102,
-  "name": "10.5",
+  "code": 103,
+  "name": "10.6",
   "whats": [
+   [
+    "10.6",
+    [
+     "Effects run far lighter on slower phones and tablets, and none are left out",
+     "A heavy part no longer leaves the rest of the level slow"
+    ]
+   ],
    [
     "10.5",
     [
@@ -241,9 +248,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/game-10.5.apk",
-  "size": 520906,
-  "sha": "e01df3b5b0f9a0c51f4f71ab1cd8e9b1921143590686e8ea64fdc162cac2d616",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798570419340/game-10.6.apk",
+  "size": 525002,
+  "sha": "6e22a39da6cde7cebdcf33a6a8976ecfd42d74f013c41ec841a20d5d7d867a68",
   "note": ""
  },
  "sets": {
