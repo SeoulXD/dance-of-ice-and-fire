@@ -22,9 +22,74 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 104,
-  "name": "10.7",
+  "code": 112,
+  "name": "11.5",
   "whats": [
+   [
+    "11.5",
+    [
+     "Animation speed in tile beats, song beats or whole bars, following your time signature and its BPM",
+     "Play on beats of the bar: colors, tile animations, effects, cameras and moves can play on just the beats you pick"
+    ]
+   ],
+   [
+    "11.4",
+    [
+     "Until this tile: anything can already be on before you get to a tile, like tiles that stay invisible until then",
+     "Start on your tap: an effect, camera or move can begin the moment you land on its tile",
+     "Position track: from here on, only this tile, or the whole level",
+     "Set or Multiply: a new effect, zoom or dots can use its own numbers, or times what is there already",
+     "Dots spin and drift at the song’s own speed, so they no longer double when a tile’s speed does",
+     "Tile look: My own, with outline, glow, gradient, see-through fill and 12 textures",
+     "Change the order of what is on a tile",
+     "Turn off: stop one effect or animation that is still going, on any tile",
+     "Start fresh: a new effect can start over instead of blending into the one before"
+    ]
+   ],
+   [
+    "11.3",
+    [
+     "Bloom runs lighter",
+     "Speed check, in Look and sound: times the effects on your own device",
+     "A color picker of our own: any color, with red, green and blue from 0 to 255"
+    ]
+   ],
+   [
+    "11.2",
+    [
+     "The Track tab has everything for tracks now: position, moves, looks, color and how tiles appear and disappear",
+     "Tile animations: Glide, Rise, Drift, From afar, Wave, Feather and Soft fade, or make your own step by step",
+     "Track color: gradient, rainbow, pulse, strobe, wave and more",
+     "Duration or Endless for effects, cameras, moves, dots, looks and colors, and a tag on the tile where it ends",
+     "Two of the same effect that overlap now each end on their own",
+     "Reduce flashing, in Look and sound"
+    ]
+   ],
+   [
+    "11.1",
+    [
+     "Background dots: Depth pushes the whole pattern back, so it looks further away"
+    ]
+   ],
+   [
+    "11.0",
+    [
+     "The dotted line between separated tracks lies over the tiles now, and turns dark or light to stand out from them"
+    ]
+   ],
+   [
+    "10.9",
+    [
+     "A faint dotted line shows where the path goes on when Position Track separates it"
+    ]
+   ],
+   [
+    "10.8",
+    [
+     "Background dots: choose their shape, color, size, amount, spread, parallax, rotation and more. Effects tab, Add an effect",
+     "Accents: a second color or shape for some of the dots, at random"
+    ]
+   ],
    [
     "10.7",
     [
@@ -254,9 +319,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798573778760/game-10.7.apk",
-  "size": 525002,
-  "sha": "15b88e585c89b7b8d37da0b99312e58da3edf68085fc2357a4d9d4d8fc0e7c40",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798584253291/game-11.5.apk",
+  "size": 557770,
+  "sha": "c63d108d6ba60a5200e6410a8a3febb189b25ad3e70bd9eed9c605759677afc9",
   "note": ""
  },
  "sets": {
