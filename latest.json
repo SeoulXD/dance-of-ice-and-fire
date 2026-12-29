@@ -22,9 +22,25 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 92,
-  "name": "9.5",
+  "code": 94,
+  "name": "9.7",
   "whats": [
+   [
+    "9.7",
+    [
+     "Tap early, and the next planet sets off from just as far back, so it lines up right on the beat instead of waiting",
+     "Lobby: tapping in time keeps you going straight, also when your taps are a bit early or late, at normal speed and at 2x",
+     "Lobby music: Tap along lines the planets up with your own song",
+     "The 60°, 120° and 180° tiles follow the way your tile faces, and never add twirls"
+    ]
+   ],
+   [
+    "9.6",
+    [
+     "Quick tiles for 60°, 120° and 180° in the Direction tab, where Add and Change used to be",
+     "The 2 tap button took the place of Loop a part"
+    ]
+   ],
    [
     "9.5",
     [
@@ -32,7 +48,7 @@
      "Edit Together: Rejoin at the top of the lobby takes you back into the level you were invited to, also after closing the game",
      "Edit Together: a Leave button for whoever was invited, and Ask for a copy in their menu. The host allows it or not, and a copy is always a remix with credit",
      "Editing one of your own levels works while you’re in someone’s session",
-     "Quick tiles for 60° and 120°, in the Track tab",
+     "Quick tiles for 60° and 120°",
      "Watch and Play it go up to 200% speed",
      "Playing from the last tile starts one tile before it",
      "All official levels are open from the start",
@@ -157,9 +173,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798511384873/game-9.5.apk",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798524798165/game-9.7-4.apk",
   "size": 475850,
-  "sha": "55847aa169451405ec0014e4c33b25b529ad20dafe7c3638d4fb5430d9039743",
+  "sha": "1ad8ea02d018e4ddb9f842aa9829ec59d6a5310666c6c97827c8eb6f9b69dfb8",
   "note": ""
  },
  "sets": {
