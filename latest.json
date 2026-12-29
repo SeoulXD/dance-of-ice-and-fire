@@ -22,9 +22,23 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 94,
-  "name": "9.7",
+  "code": 95,
+  "name": "9.8",
   "whats": [
+   [
+    "9.8",
+    [
+     "Effects: camera moves, flash, shake, bloom, color filters, VHS, weather and more, each starting on the tile you pick",
+     "Shapes and text to decorate with, that you can drag, size, turn and give parallax",
+     "Layers: put any tile, shape or text on a layer of its own, reorder them, and give one layer its own effects",
+     "Move anything over time: shapes, text, tiles and whole layers",
+     "Tile looks: minimal, neon, inverted and gem",
+     "Lobby: no more swiping, 2x or editor tile. A slipping thumb can’t undo your step, and tapping on into an edge no longer sends you up or down",
+     "Pause while you watch a level, and go on from the same spot",
+     "Sound: less crackle when a hit lands on loud music, and no click when the song stops or starts",
+     "Lobby music: Tap along lines the planets up with your own song"
+    ]
+   ],
    [
     "9.7",
     [
@@ -173,9 +187,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798524798165/game-9.7-4.apk",
-  "size": 475850,
-  "sha": "1ad8ea02d018e4ddb9f842aa9829ec59d6a5310666c6c97827c8eb6f9b69dfb8",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798525440432/game-9.8.apk",
+  "size": 504522,
+  "sha": "2f280780e8361045f788a390d225011532ba9a522ff5f6eded4eb0d5c2afa7ed",
   "note": ""
  },
  "sets": {
