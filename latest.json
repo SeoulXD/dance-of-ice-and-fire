@@ -22,9 +22,17 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 95,
-  "name": "9.8",
+  "code": 96,
+  "name": "9.9",
   "whats": [
+   [
+    "9.9",
+    [
+     "Presets: save any tile’s settings, like a track move, an effect, a speed or a position, and put them on one tile or many with a tap",
+     "Hit sound volume, in the menu under Look and sound",
+     "The Tap in tab is gone"
+    ]
+   ],
    [
     "9.8",
     [
@@ -187,9 +195,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798525440432/game-9.8.apk",
-  "size": 504522,
-  "sha": "2f280780e8361045f788a390d225011532ba9a522ff5f6eded4eb0d5c2afa7ed",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798528107718/game-9.9-2.apk",
+  "size": 508618,
+  "sha": "5b2189e449c6ffc1f9aade54a587a5b8ec1e86044bdb7d723192685909988d63",
   "note": ""
  },
  "sets": {
