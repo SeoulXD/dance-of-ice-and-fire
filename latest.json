@@ -22,9 +22,15 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 103,
-  "name": "10.6",
+  "code": 104,
+  "name": "10.7",
   "whats": [
+   [
+    "10.7",
+    [
+     "Levels without heavy effects stay sharp. 10.6 could make them blurry on tablets for no good reason"
+    ]
+   ],
    [
     "10.6",
     [
@@ -248,9 +254,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798570419340/game-10.6.apk",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798573778760/game-10.7.apk",
   "size": 525002,
-  "sha": "6e22a39da6cde7cebdcf33a6a8976ecfd42d74f013c41ec841a20d5d7d867a68",
+  "sha": "15b88e585c89b7b8d37da0b99312e58da3edf68085fc2357a4d9d4d8fc0e7c40",
   "note": ""
  },
  "sets": {
