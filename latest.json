@@ -22,9 +22,36 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 112,
-  "name": "11.5",
+  "code": 116,
+  "name": "11.9",
   "whats": [
+   [
+    "11.9",
+    [
+     "With the settings of Position track or Move track open, dragging the level moves your view, and two fingers zoom. Dragging moves the track, in the menu, brings the old way back"
+    ]
+   ],
+   [
+    "11.8",
+    [
+     "Sliders in the background maker no longer open the keyboard. Tap right on the number to type one"
+    ]
+   ],
+   [
+    "11.7",
+    [
+     "Lessons light up exactly what to touch at every step, and scroll to it for you"
+    ]
+   ],
+   [
+    "11.6",
+    [
+     "Moving backgrounds: make your own with patterns, strokes, words, numbers, tunnels, drawings and more, with movements on the beat, groups and a full timeline",
+     "A path in the lobby for your background projects, starting with Create new, and short lessons that teach you to animate",
+     "Put a background on any tile of a level, or bring in a picture, GIF or video from your phone",
+     "Share a background project as one file"
+    ]
+   ],
    [
     "11.5",
     [
@@ -319,123 +346,216 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798584253291/game-11.5.apk",
-  "size": 557770,
-  "sha": "c63d108d6ba60a5200e6410a8a3febb189b25ad3e70bd9eed9c605759677afc9",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/game-11.9.apk",
+  "size": 602826,
+  "sha": "0042a831ef16bb918279393c55777293aaf8763aa241ddbc602db817191f2e7a",
   "note": ""
  },
  "sets": {
-  "made": 1798566194086,
+  "made": 1798617557953,
   "list": [
    {
     "id": "my8asx4u14oaz",
-    "title": "Gone In The Morning",
-    "h": "pmevmy1p4wy9x",
-    "v": 10,
+    "title": "Frums - Gone In The Morning",
+    "h": "1g8v0abphmpla",
+    "v": 11,
     "parts": [
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p1.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p1.bin",
       "size": 1048576,
-      "sha": "800f1924e5daeca05e8db44a939175861518dd415e8cb0c5d4e8cd4405b4abd7"
+      "sha": "bd08506543b169f5f704c772e8c7f6f961b92322afbfbf7c330626e85fcb306c"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p2.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p2.bin",
       "size": 1048576,
-      "sha": "f139c96ce94b06e5dab208888eeaaa2e263c5517679a2a60c25a6155593f8439"
+      "sha": "39a1ab5d450d8bd4331b12695394bb58060020cdc681a049ae135a3e7a30cb18"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p3.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p3.bin",
       "size": 1048576,
-      "sha": "bcf166452b0e69c04c978b19d722df2ba902514d817455f12aa29bd253e58076"
+      "sha": "13a038826faefbeaed80f7e758fa6f60a775ea43c78fbe3c8e8ef93cb110c00f"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p4.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p4-2.bin",
       "size": 1048576,
-      "sha": "8d1afe8708e92e124b700691c23c4f87aea0b015b4f928f688eaad629c682878"
+      "sha": "e2f9cee658c550897541cb0f043932191f0ae75449da7226bf6f9a88b74b5097"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p5.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p5.bin",
       "size": 1048576,
-      "sha": "73cbbc8ab7d2f962668e80d591407043ab91cc7c4ef55b2c70fe116ffe27fc4a"
+      "sha": "bdaf5e39ea5d43ba47f0043f6c967f858e9fd9219bf014a926e604e1bf795b7c"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798566215426/level-my8asx4u14oaz-p6.bin",
-      "size": 184041,
-      "sha": "fbe3d82ca1ff4edf124b89d7609e972258f5faa6e0d5badf5c2eee4d8a6281a0"
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p6.bin",
+      "size": 200895,
+      "sha": "c8e482a4bcae16f74d9f7ee994ac0a15ab5001e4023390d288a06642f5d21eed"
      }
     ]
    },
    {
     "id": "my57sgple1mjz",
-    "title": "Stochatstic",
-    "h": "1ih46ishz2uz",
+    "title": "Frums - Stochatstic",
+    "h": "g0voga1x239ff",
+    "v": 11,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p1.bin",
+      "size": 1048576,
+      "sha": "3b18873a5b82a272e17287de2a8c962947da7b18b00e3ee3c2ccd4a7c5a04d13"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p2.bin",
+      "size": 1048576,
+      "sha": "2e2bbf224f88dd51773d7276dc131e33c90a4d16c8a187ae08fda3e62c9e2450"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p3.bin",
+      "size": 1048576,
+      "sha": "222785d0f4d7f9c194c4d8f9875569c1cb50badbb4f13cfdb80291521f7a7dc6"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p4.bin",
+      "size": 1048576,
+      "sha": "d94dfa1d91b59980b4b60659d4cc967e7fe80229d78a2c9d0f987feefbe16baf"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p5.bin",
+      "size": 1048576,
+      "sha": "b8018241cbf456cd4869ca20a5696ea836ff78731550d19e29819d44bb8587fe"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p6-5.bin",
+      "size": 1048576,
+      "sha": "dc3e8a24d2c698b85024b362e9745f649f4d5d6ef43c29068d7972fbf30f4d6a"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p7.bin",
+      "size": 1048576,
+      "sha": "bd5163966e1768ccbe95dfe7abc245dad7ffbd306b48e4d407be5980f7a99c82"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p8.bin",
+      "size": 1048576,
+      "sha": "a03b55a9f9585f2b94693b1fa8f3d767742583209f8792b30e35980cef8b235a"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p9.bin",
+      "size": 1048576,
+      "sha": "d702da665a1f27935b918d91266d6a46ec1a2eff7fafa78d579624b0dd64b83b"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p10.bin",
+      "size": 1048576,
+      "sha": "4890a68824282df0ee6a7e52a50afe3831391f42ae3c81613cca3503dc4ea359"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p11.bin",
+      "size": 81485,
+      "sha": "476f608d6a2d375d9a0573f2d26be0c2e07ba5d5b5cc13c90e6aaba714e455fe"
+     }
+    ]
+   },
+   {
+    "id": "my9pdmv5fl3rw",
+    "title": "Frums - Rosebud Ravine",
+    "h": "13ibh641tlfoyw",
     "v": 10,
     "parts": [
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798465665112/levels.zip",
-      "size": 14484453,
-      "sha": "7e7a4673c6b9bf8e00919456e262f40cec11dbecb6f5da87324637284e9f39cc"
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798614099885/level-my9pdmv5fl3rw-p1.bin",
+      "size": 1048576,
+      "sha": "3c1e2818d6ff02b95a00598118a6cac97ec1421db2eabd5e4fc8d7efc9d94965"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798614099885/level-my9pdmv5fl3rw-p2-5.bin",
+      "size": 1048576,
+      "sha": "25f39d4387b6ebbff4efe22160c69eb43749312ebf1c11d3ca9c64a30d1670d8"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616686615/level-my9pdmv5fl3rw-p3.bin",
+      "size": 1048576,
+      "sha": "b010d762be6da958bed60d64a15fd158055cce6ca4c8d1cf029ea7184cfa175c"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my9pdmv5fl3rw-p4.bin",
+      "size": 738038,
+      "sha": "25c2d427fd6969de2f6f71e3ed70b0000a6b0a1dc96b683ee23dc8ffa20a38f1"
      }
     ]
    },
    {
     "id": "my7rajmimsxyh",
-    "title": "EndleSSStation",
-    "h": "1tprg3r1goap3h",
-    "v": 10,
+    "title": "Frums - EndleSSStation",
+    "h": "sz3sy3118ulkz",
+    "v": 11,
     "parts": [
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p1.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p1.bin",
       "size": 1048576,
-      "sha": "498d9bf21ba5dad0c75facddc868e9142a2a9f02f06105d83c3cc3bb67fac684"
+      "sha": "be56cb1379209a6a908abac8b39fe688dc987885b9c2d64fc36cef9d06132bd4"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p2-7.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p2.bin",
       "size": 1048576,
-      "sha": "cd4128bbc27bfa434d71bab6fd8ecddfb84a1d8642623e68b4c91060cee4d0cf"
+      "sha": "830c3e3e65c330983fed5596587fc2768faa8b79b7c6acba2cbfa5a5ea0fde50"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p3.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p3.bin",
       "size": 1048576,
-      "sha": "f5cff2bb24ebab4a9cd1efab00abbede5581cf4ad99931eed605d8647e3d63c2"
+      "sha": "cd4a6c67b6eaf9e0ee1f88b4d4858bc6f3312304d43eca8a600dcc06f6d17b2d"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p4.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p4.bin",
       "size": 1048576,
-      "sha": "14d6ad44414e7f093b7d8c546fc895ce4fa0538dfbb6359395eed728e5920437"
+      "sha": "988edcd283de6266ecac12796a7e560e09e2c87ec98c2191496ea6365dc0e755"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798500049394/level-my7rajmimsxyh-p5.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p5.bin",
       "size": 1048576,
-      "sha": "e7deaaa316833e21fbd267854a775cb0a73b2524681c4bb53d055b32b51d82c1"
+      "sha": "cdc74f33f6ab0226e4c806d274f6a0fc957e4e9bcf0250450c1d8a9bb52c8de6"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798501969865/level-my7rajmimsxyh-p6.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p6.bin",
       "size": 1048576,
-      "sha": "053ba2679c23d847133b70dea67b29ef6fd8924aee838d209c1d026950fc6b89"
+      "sha": "c4986008aa19a3d3743e9bdc8e53b91428a2f29ece384ab9d5059e9f00d2e2e0"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798501969865/level-my7rajmimsxyh-p7.bin",
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p7.bin",
       "size": 1048576,
-      "sha": "442eafe97906836182637e647bfa784c2b814edd862c024af656b72a2ed4979b"
+      "sha": "8f5ea41770ab373cf4406ae63be686ee5c35e933abbf3eb12f0edbfd6a9b757c"
      },
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798501969865/level-my7rajmimsxyh-p8.bin",
-      "size": 93773,
-      "sha": "58e60905fb98bbce359343291aab060a4a86f43724e7a33078697d710eebe52f"
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p8.bin",
+      "size": 106873,
+      "sha": "dfa781838701d3fc22293ca8754df520b34f6cd3bce71565708046c9406b2c7d"
      }
     ]
    },
    {
     "id": "my6q8g9on45nc",
-    "title": "Bee.",
-    "h": "1k603ye8errsx",
-    "v": 10,
+    "title": "GD52 - Bee.",
+    "h": "hi18twqutga8",
+    "v": 11,
     "parts": [
      {
-      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798465665112/levels.zip",
-      "size": 14484453,
-      "sha": "7e7a4673c6b9bf8e00919456e262f40cec11dbecb6f5da87324637284e9f39cc"
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p1.bin",
+      "size": 1048576,
+      "sha": "9508d28f5c16d47b52dbe1b333cf3396ac2da43043163543227ca1bd086a97c2"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p2.bin",
+      "size": 1048576,
+      "sha": "4991291b7bd7cbec7f6ed61b07a3b11c36f37fcf1305b5adc795e7f4b59a32af"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p3.bin",
+      "size": 1048576,
+      "sha": "3aa19dbb13df1e88070e482d8b87051b8bf1e2068fcc9496225cc2644969b1df"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p4.bin",
+      "size": 757890,
+      "sha": "bfcbbcc1c57b730f56bbfe03571db27ec6aeb7efcf695d3f61790a87f51584be"
      }
     ]
    }
