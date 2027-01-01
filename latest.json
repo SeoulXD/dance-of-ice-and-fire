@@ -22,9 +22,131 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 116,
-  "name": "11.9",
+  "code": 137,
+  "name": "14.0",
   "whats": [
+   [
+    "14.0",
+    [
+     "Make the lobby your own: the color behind it, the color of its tiles, and the background dots with everything they can do in a level, like moving with the beat or the bass of the lobby music. Press the gem in the lobby"
+    ]
+   ],
+   [
+    "13.9",
+    [
+     "A new app icon: two orbs going around each other on black"
+    ]
+   ],
+   [
+    "13.8",
+    [
+     "While you watch, the speed button opens a slider, 10% to 200%, and the new speed starts right where you are instead of from the beginning"
+    ]
+   ],
+   [
+    "13.7",
+    [
+     "The background dots can shift by one space on the beat or the bar, in an order you choose or at random, and turn by 90, 180, 360 or any number of degrees: each dot, the whole grid, or both. Pick a curve for how smooth it is"
+    ]
+   ],
+   [
+    "13.6",
+    [
+     "You can see the hits per second while a level plays. Turn it on in Settings, Playing"
+    ]
+   ],
+   [
+    "13.5",
+    [
+     "The background dots can move with the music: on the beat, or when the bass hits in the song. As a wave too. It is in Effects, Background dots"
+    ]
+   ],
+   [
+    "13.4",
+    [
+     "Twirls are red or blue: red when the turn after it is less than 180 degrees, so the next tap comes quickly, and blue otherwise",
+     "Fixed: background dots fading off and on while a level plays, whenever the camera zoomed"
+    ]
+   ],
+   [
+    "13.3",
+    [
+     "The planets are one plain color with a black outline, and rainbow is an orb that changes color. Trails are the way they were",
+     "New in Settings, Playing: turn the planet trail off, and Delete shader cache"
+    ]
+   ],
+   [
+    "13.0",
+    [
+     "You can hide the little event tabs on tiles while a level plays, like the 2x on speed changes. It is in Settings, Playing"
+    ]
+   ],
+   [
+    "12.9",
+    [
+     "Cinematic camera, in Effect: it follows, looks ahead, turns and zooms by itself, in three styles. Your own cameras still take over where you place them"
+    ]
+   ],
+   [
+    "12.8",
+    [
+     "Fury trail, a new effect: jagged streaks in your track’s own colors stream off it, opposite to where the camera goes. A fast camera makes them long, a still one makes none"
+    ]
+   ],
+   [
+    "12.7",
+    [
+     "In the lobby’s color room, the planet that lands on a color takes it. Step on both tiles of a color to change both planets"
+    ]
+   ],
+   [
+    "12.6",
+    [
+     "The cat rater takes five looks at a level now: speed, stamina, patterns, reading and nerves, drawn on one chart",
+     "The cat explains the hardest part: what happens in it, why it is hard, and how to get through it. In the editor, press Why? in its bubble"
+    ]
+   ],
+   [
+    "12.5",
+    [
+     "Hit sounds: 17 to choose from, for one tile, from a tile on, or the whole level, in the Track tab. A multi-tap can sound on every tap",
+     "Rainbow, fire and frost planets, and two tiles of each color in the lobby so they are easier to land on",
+     "Fixed: planets drew a full circle after some multi-taps, and jumped when starting on one"
+    ]
+   ],
+   [
+    "12.4",
+    [
+     "Multi-taps sit straight, however many taps they need"
+    ]
+   ],
+   [
+    "12.3",
+    [
+     "Multi-tap opens its menu right away, and a tile can need up to 30 taps. From 5 on, you have until the next tile to get them all in"
+    ]
+   ],
+   [
+    "12.2",
+    [
+     "Time signatures can start late, a number of beats after their tile",
+     "Multi-tap colors: press Multi-tap again on one to follow the track’s color, or color them all by how many taps they need"
+    ]
+   ],
+   [
+    "12.1",
+    [
+     "Stand right below a level in the lobby to hear its song, from around its hardest part"
+    ]
+   ],
+   [
+    "12.0",
+    [
+     "A cleaner editor: every tab fits, buttons that a tab doesn’t need step aside, and Track has room to breathe",
+     "A short menu, with Files and Settings on pages of their own. Look and sound is in Settings now",
+     "Hide parts, in the menu: put any part of the editor out of sight to see more of the level"
+    ]
+   ],
    [
     "11.9",
     [
@@ -346,13 +468,13 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/game-11.9.apk",
-  "size": 602826,
-  "sha": "0042a831ef16bb918279393c55777293aaf8763aa241ddbc602db817191f2e7a",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/game-14.0.apk",
+  "size": 639771,
+  "sha": "93f4f651f635d41d5fc1c25a0590b825af2eebbf7119610d6895bc57013a9629",
   "note": ""
  },
  "sets": {
-  "made": 1798617557953,
+  "made": 1798777593308,
   "list": [
    {
     "id": "my8asx4u14oaz",
@@ -389,6 +511,89 @@
       "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p6.bin",
       "size": 200895,
       "sha": "c8e482a4bcae16f74d9f7ee994ac0a15ab5001e4023390d288a06642f5d21eed"
+     }
+    ]
+   },
+   {
+    "id": "mya9hae894iqz",
+    "title": "Frums - Metal",
+    "h": "6fylml1deynw4",
+    "v": 10,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p1.bin",
+      "size": 1048576,
+      "sha": "9433b59c43b68a5459b60e016afeadd4661259448e4a33fb43652f303f65ac5c"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p2.bin",
+      "size": 1048576,
+      "sha": "56a8c997722b5c1e9e49885fca428f7e45af718ab748ea6e2da0e1206df447e5"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p3.bin",
+      "size": 1048576,
+      "sha": "4d5bf89bfb2d3fae88a104467141f16f77181b0be18e8d9ea7d207e86c65f376"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p4.bin",
+      "size": 1048576,
+      "sha": "5bf1ac143824a77c9b4c1fa5f6c49d05b88010803743e64e53a9d7956402e715"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p5.bin",
+      "size": 1048576,
+      "sha": "a6dcaa17ce1cac79ca9354e83583e7285489523c97a034ca24157401682869e3"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p6.bin",
+      "size": 1048576,
+      "sha": "1b6d65d4bf9c4642bcdd0e39502f09c1761ec6d80e77c745ef446de0b94f6dc2"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p7.bin",
+      "size": 1048576,
+      "sha": "46d555162a3c8599edaf7dd8a355981b35f5c29cbde0597e79700de1f1c54e8f"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p8.bin",
+      "size": 1048576,
+      "sha": "2e2490e437398f41438c00650a2646345c33cd58f9296211cdd77a2b817bfa20"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p9.bin",
+      "size": 1048576,
+      "sha": "23f5f306c0618e24c62908c2c965d28f96e4b6dc6f9bdf3c7a3be0a3ad8c112f"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p10.bin",
+      "size": 1048576,
+      "sha": "28c8d9974ac387c4b06f18a950c9badc25e9ac1526ff69c904c2f8130de4a8eb"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p11.bin",
+      "size": 1048576,
+      "sha": "14979df160ca1d941c3c39094e3d5aeb473f06be452bacb432281ea12467a8a2"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p12.bin",
+      "size": 1048576,
+      "sha": "a0998679866619e59e5d83f1b20ec2f9bfd8b345c2d3fd40677a89237d52c2cc"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p13.bin",
+      "size": 1048576,
+      "sha": "79ff4a421b31208cc67392441e1f85674173ecf47ea381cafd393aec1af22386"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p14.bin",
+      "size": 1048576,
+      "sha": "a00ab5e953be3a519b78fcc28186d761dcdd2a4b267d31077c4c06e2fc50fc12"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p15.bin",
+      "size": 558456,
+      "sha": "2018878483711630eadc9b910fb2c765de2457949ea309b58fe893967c05c029"
      }
     ]
    },
