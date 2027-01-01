@@ -22,9 +22,18 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 144,
-  "name": "15.4",
+  "code": 145,
+  "name": "16.0",
   "whats": [
+   [
+    "16.0",
+    [
+     "The Featured path is for everyone now: levels from players, picked and rated. They turn up by themselves, and work without internet once you have played them",
+     "Send in one of your own levels, and it could be there too",
+     "Levels you featured yourself are still there, only on your phone",
+     "Something wrong with a featured level? You can report it"
+    ]
+   ],
    [
     "15.4",
     [
@@ -501,9 +510,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798793519666/game-15.4.apk",
-  "size": 660251,
-  "sha": "5f20476a951e20148d5cf0e868dd127fd6acecf197f2ce9f2067bd956d17519c",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798794789043/game-16.0.apk",
+  "size": 664347,
+  "sha": "996e641804560a5b09a88bbddedc813c020af4a1a702ad6c0e661e68639f77da",
   "note": ""
  },
  "sets": {
