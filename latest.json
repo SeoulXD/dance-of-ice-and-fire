@@ -22,9 +22,24 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 145,
-  "name": "16.0",
+  "code": 147,
+  "name": "16.2",
   "whats": [
+   [
+    "16.2",
+    [
+     "Track, Effects and Layers: the list under the buttons has much more room, and shows what’s on this tile first"
+    ]
+   ],
+   [
+    "16.1",
+    [
+     "The editor is tidier: the controls take less room, so you see more of the level",
+     "Every kind of button has its own color",
+     "Tap the tab you’re on to hide the controls, and again to bring them back",
+     "Parts is in the menu, and in the details when you tap the beat"
+    ]
+   ],
    [
     "16.0",
     [
@@ -510,9 +525,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798794789043/game-16.0.apk",
-  "size": 664347,
-  "sha": "996e641804560a5b09a88bbddedc813c020af4a1a702ad6c0e661e68639f77da",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798833002119/game-16.2.apk",
+  "size": 668443,
+  "sha": "bf5b134003d7eb55acd6b938c42372448a3fe93c9fa4a50113f7141959fa5dd8",
   "note": ""
  },
  "sets": {
