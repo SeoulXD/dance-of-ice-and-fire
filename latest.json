@@ -22,9 +22,26 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 147,
-  "name": "16.2",
+  "code": 149,
+  "name": "17.1",
   "whats": [
+   [
+    "17.1",
+    [
+     "The top of the lobby is tidier: Rejoin is on the same line as the other buttons, and the lock no longer covers the lobby look button"
+    ]
+   ],
+   [
+    "17.0",
+    [
+     "Death Link, for Play Together: one dies, everyone dies. You have to survive the same try",
+     "Beat a level while someone else is still in it? A button lets you spectate them right away",
+     "Play Together: you and whoever is nearby start at the same moment, and go again until everyone has beaten the level. It’s in the level’s menu, for tutorials too",
+     "Out or done? You watch whoever is still going, and the next try begins for everyone at once",
+     "Nearby: others move smoothly in the lobby now, without jumping at every step",
+     "Renaming a level works again"
+    ]
+   ],
    [
     "16.2",
     [
@@ -525,9 +542,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798833002119/game-16.2.apk",
-  "size": 668443,
-  "sha": "bf5b134003d7eb55acd6b938c42372448a3fe93c9fa4a50113f7141959fa5dd8",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798838884872/game-17.1.apk",
+  "size": 676635,
+  "sha": "f2c6859794af02a0a5966e7d5faf5d1cef93ffa75fc5fdef415c93f7961a32bd",
   "note": ""
  },
  "sets": {
