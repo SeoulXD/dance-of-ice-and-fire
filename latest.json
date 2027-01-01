@@ -22,9 +22,15 @@
   "note": "Let's go, release!"
  },
  "app": {
-  "code": 137,
-  "name": "14.0",
+  "code": 138,
+  "name": "14.1",
   "whats": [
+   [
+    "14.1",
+    [
+     "Black planets, with a white outline and a white trail. They are at the bottom of the lobby’s color floor"
+    ]
+   ],
    [
     "14.0",
     [
@@ -468,9 +474,9 @@
     ]
    ]
   ],
-  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/game-14.0.apk",
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798780179126/game-14.1.apk",
   "size": 639771,
-  "sha": "93f4f651f635d41d5fc1c25a0590b825af2eebbf7119610d6895bc57013a9629",
+  "sha": "44a2099438934a2fbd0063c46caf9136a32f0d88d71794b4318e567e9ac96a93",
   "note": ""
  },
  "sets": {
