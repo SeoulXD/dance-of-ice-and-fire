@@ -1,1 +1,805 @@
-{"levels":{"made":1798465653833,"list":[{"id":"my57sgple1mjz","title":"Stochatstic","h":"1ih46ishz2uz","v":10},{"id":"my6q8g9on45nc","title":"Bee.","h":"1k603ye8errsx","v":10}],"past":{},"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798465665112/levels.zip","size":14484453,"sha":"7e7a4673c6b9bf8e00919456e262f40cec11dbecb6f5da87324637284e9f39cc","note":"Let's go, release!"},"app":{"code":138,"name":"14.1","whats":[["14.1",["Black planets, with a white outline and a white trail. They are at the bottom of the lobby’s color floor"]],["14.0",["Make the lobby your own: the color behind it, the color of its tiles, and the background dots with everything they can do in a level, like moving with the beat or the bass of the lobby music. Press the gem in the lobby"]],["13.9",["A new app icon: two orbs going around each other on black"]],["13.8",["While you watch, the speed button opens a slider, 10% to 200%, and the new speed starts right where you are instead of from the beginning"]],["13.7",["The background dots can shift by one space on the beat or the bar, in an order you choose or at random, and turn by 90, 180, 360 or any number of degrees: each dot, the whole grid, or both. Pick a curve for how smooth it is"]],["13.6",["You can see the hits per second while a level plays. Turn it on in Settings, Playing"]],["13.5",["The background dots can move with the music: on the beat, or when the bass hits in the song. As a wave too. It is in Effects, Background dots"]],["13.4",["Twirls are red or blue: red when the turn after it is less than 180 degrees, so the next tap comes quickly, and blue otherwise","Fixed: background dots fading off and on while a level plays, whenever the camera zoomed"]],["13.3",["The planets are one plain color with a black outline, and rainbow is an orb that changes color. Trails are the way they were","New in Settings, Playing: turn the planet trail off, and Delete shader cache"]],["13.0",["You can hide the little event tabs on tiles while a level plays, like the 2x on speed changes. It is in Settings, Playing"]],["12.9",["Cinematic camera, in Effect: it follows, looks ahead, turns and zooms by itself, in three styles. Your own cameras still take over where you place them"]],["12.8",["Fury trail, a new effect: jagged streaks in your track’s own colors stream off it, opposite to where the camera goes. A fast camera makes them long, a still one makes none"]],["12.7",["In the lobby’s color room, the planet that lands on a color takes it. Step on both tiles of a color to change both planets"]],["12.6",["The cat rater takes five looks at a level now: speed, stamina, patterns, reading and nerves, drawn on one chart","The cat explains the hardest part: what happens in it, why it is hard, and how to get through it. In the editor, press Why? in its bubble"]],["12.5",["Hit sounds: 17 to choose from, for one tile, from a tile on, or the whole level, in the Track tab. A multi-tap can sound on every tap","Rainbow, fire and frost planets, and two tiles of each color in the lobby so they are easier to land on","Fixed: planets drew a full circle after some multi-taps, and jumped when starting on one"]],["12.4",["Multi-taps sit straight, however many taps they need"]],["12.3",["Multi-tap opens its menu right away, and a tile can need up to 30 taps. From 5 on, you have until the next tile to get them all in"]],["12.2",["Time signatures can start late, a number of beats after their tile","Multi-tap colors: press Multi-tap again on one to follow the track’s color, or color them all by how many taps they need"]],["12.1",["Stand right below a level in the lobby to hear its song, from around its hardest part"]],["12.0",["A cleaner editor: every tab fits, buttons that a tab doesn’t need step aside, and Track has room to breathe","A short menu, with Files and Settings on pages of their own. Look and sound is in Settings now","Hide parts, in the menu: put any part of the editor out of sight to see more of the level"]],["11.9",["With the settings of Position track or Move track open, dragging the level moves your view, and two fingers zoom. Dragging moves the track, in the menu, brings the old way back"]],["11.8",["Sliders in the background maker no longer open the keyboard. Tap right on the number to type one"]],["11.7",["Lessons light up exactly what to touch at every step, and scroll to it for you"]],["11.6",["Moving backgrounds: make your own with patterns, strokes, words, numbers, tunnels, drawings and more, with movements on the beat, groups and a full timeline","A path in the lobby for your background projects, starting with Create new, and short lessons that teach you to animate","Put a background on any tile of a level, or bring in a picture, GIF or video from your phone","Share a background project as one file"]],["11.5",["Animation speed in tile beats, song beats or whole bars, following your time signature and its BPM","Play on beats of the bar: colors, tile animations, effects, cameras and moves can play on just the beats you pick"]],["11.4",["Until this tile: anything can already be on before you get to a tile, like tiles that stay invisible until then","Start on your tap: an effect, camera or move can begin the moment you land on its tile","Position track: from here on, only this tile, or the whole level","Set or Multiply: a new effect, zoom or dots can use its own numbers, or times what is there already","Dots spin and drift at the song’s own speed, so they no longer double when a tile’s speed does","Tile look: My own, with outline, glow, gradient, see-through fill and 12 textures","Change the order of what is on a tile","Turn off: stop one effect or animation that is still going, on any tile","Start fresh: a new effect can start over instead of blending into the one before"]],["11.3",["Bloom runs lighter","Speed check, in Look and sound: times the effects on your own device","A color picker of our own: any color, with red, green and blue from 0 to 255"]],["11.2",["The Track tab has everything for tracks now: position, moves, looks, color and how tiles appear and disappear","Tile animations: Glide, Rise, Drift, From afar, Wave, Feather and Soft fade, or make your own step by step","Track color: gradient, rainbow, pulse, strobe, wave and more","Duration or Endless for effects, cameras, moves, dots, looks and colors, and a tag on the tile where it ends","Two of the same effect that overlap now each end on their own","Reduce flashing, in Look and sound"]],["11.1",["Background dots: Depth pushes the whole pattern back, so it looks further away"]],["11.0",["The dotted line between separated tracks lies over the tiles now, and turns dark or light to stand out from them"]],["10.9",["A faint dotted line shows where the path goes on when Position Track separates it"]],["10.8",["Background dots: choose their shape, color, size, amount, spread, parallax, rotation and more. Effects tab, Add an effect","Accents: a second color or shape for some of the dots, at random"]],["10.7",["Levels without heavy effects stay sharp. 10.6 could make them blurry on tablets for no good reason"]],["10.6",["Effects run far lighter on slower phones and tablets, and none are left out","A heavy part no longer leaves the rest of the level slow"]],["10.5",["New effect: Blackout. At 100% the whole level goes black and stays that way, on the last tile too","Flash: choose how long it lasts before it fades, or let it never fade","Darker and Color wash cover everything at 100%"]],["10.4",["Presets: Combine makes several into one, in the order you tap them","Presets: change many at once, like how late they start. Tap Change, then Several"]],["10.3",["Presets: long names fit on their buttons"]],["10.2",["Presets that use the same effect, or both move the camera, can be on one tile together"]],["10.1",["Effects are much lighter on phones, above all old TV, VHS, night vision and film grain","Camera and effect tiles have icons, on the tiles and on the timeline, and a list on the Effects page takes you to any of them","Camera feel: one move for each landing, from smooth to sharp, with a curve of your choice","The tile a camera stays on is ringed, and you can tap a tile to choose it","Tap preview, in the menu: tap a tile, shape or text to see its effects and moves play","New effect: Black sobel, where only the edges light up","Turning goes in steps of 5 degrees"]],["10.0",["Camera follow: choose what the camera follows, how fast, in which direction and how far it looks ahead, or lock it on. It can also go to a tile, back to the start, or stay where it is","Camera settings play with the planets while you change them, and on the start tile they set how the level begins"]],["9.9",["Presets: save any tile’s settings, like a track move, an effect, a speed or a position, and put them on one tile or many with a tap","Hit sound volume, in the menu under Look and sound","The Tap in tab is gone"]],["9.8",["Effects: camera moves, flash, shake, bloom, color filters, VHS, weather and more, each starting on the tile you pick","Shapes and text to decorate with, that you can drag, size, turn and give parallax","Layers: put any tile, shape or text on a layer of its own, reorder them, and give one layer its own effects","Move anything over time: shapes, text, tiles and whole layers","Tile looks: minimal, neon, inverted and gem","Lobby: no more swiping, 2x or editor tile. A slipping thumb can’t undo your step, and tapping on into an edge no longer sends you up or down","Pause while you watch a level, and go on from the same spot","Sound: less crackle when a hit lands on loud music, and no click when the song stops or starts","Lobby music: Tap along lines the planets up with your own song"]],["9.7",["Tap early, and the next planet sets off from just as far back, so it lines up right on the beat instead of waiting","Lobby: tapping in time keeps you going straight, also when your taps are a bit early or late, at normal speed and at 2x","Lobby music: Tap along lines the planets up with your own song","The 60°, 120° and 180° tiles follow the way your tile faces, and never add twirls"]],["9.6",["Quick tiles for 60°, 120° and 180° in the Direction tab, where Add and Change used to be","The 2 tap button took the place of Loop a part"]],["9.5",["Edit Together: a short drop in the Wi-Fi no longer throws you out, and New level works again after a session","Edit Together: Rejoin at the top of the lobby takes you back into the level you were invited to, also after closing the game","Edit Together: a Leave button for whoever was invited, and Ask for a copy in their menu. The host allows it or not, and a copy is always a remix with credit","Editing one of your own levels works while you’re in someone’s session","Quick tiles for 60° and 120°","Watch and Play it go up to 200% speed","Playing from the last tile starts one tile before it","All official levels are open from the start","Official levels can be copied to your own levels with the PIN, and one of your own can take the place of an official one"]],["9.4",["Publishing keeps trying by itself when GitHub is having trouble"]],["9.3",["Updates are much smaller: the app is under 1 MB, and only levels that changed are downloaded"]],["9.2",["Lobby: Official, Featured and Custom buttons take you straight to that path","Lobby: on a path, the arrows hop from level to level. Left from the first one goes back to the middle","Lobby: a home button to get back to the middle from anywhere","Edit Together: whoever has control keeps it, even while the host is off playing or editing something else"]],["9.1",["Edit Together: whoever was invited can ask for control, once a minute, and the host answers with Give or Not now","Spectate: tap a reaction and it pops up for the player: thumbs up, so close, laughing, pensive, worried or tada","Edit Together: pressing Save on the invited side sends the host a small reminder to save","The bar that shows who is editing is smaller"]],["9.0",["If the official levels ended up loose in your editor, they go back to their place on the path, and that can’t happen the same way again","Spectate: watch someone nearby play, with the song right where it is for them. It’s in the level’s menu, and in the editor while you edit together","The cat can mark the hardest part of your level while you edit, and tell you if it’s too hard for the rest. It’s in Look and sound"]],["8.9",["Level history only shows your own levels, without the official ones and without every tutorial"]],["8.8",["Edit together: host a level, open it in the editor, and invite someone from the menu","One person edits and the other can playtest from any tile, and you see each other the whole time","Allow copying lets someone make a remix, which always credits the original"]],["8.7",["Host one of your own levels: on the same Wi-Fi, others can join and play it with you","Hosted levels stand on their own strip, up from the middle of the lobby floor","Playing on the same spot, the other player’s planets are hidden","You can leave the update page while it downloads, and it waits until you’ve saved"]],["8.6",["Nearby: the others’ planets take turns again when they walk, just like yours"]],["8.5",["Nearby: play official levels together. You see each other’s planets in the level, fainter the closer they are","Join: when someone is in an official level, open its menu to start right where they are","A tag on the level’s picture shows who is in it and how far they are"]],["8.4",["Nearby: you can follow each other everywhere in the lobby. On the level paths they turn see-through, and a marker shows where they are when they’re off the screen","The color room can always be seen from the lobby floor"]],["8.3",["Nearby: see each other in the lobby when you’re on the same Wi-Fi. Step on the pink tile to turn it on","A color room for your planets, down the path from the lobby floor"]],["8.2",["Updates now arrive in the game. When the bell has a dot, tap it and press Update","Every official level has a version number, starting at v1.0","A What’s new button next to the bell, with everything each update added"]],["7.8",["The first official levels, Stochatstic and Bee., each with its own tutorials"]],["7.7",["Three paths in the lobby: official levels on top, featured in the middle, your own at the bottom"]],["7.6",["Your best run shows on each level, and skulls mark where you keep dying","Loop a part to practice it, or let it build up speed","A tile that takes you straight to the hardest part of a level"]]],"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798780179126/game-14.1.apk","size":639771,"sha":"44a2099438934a2fbd0063c46caf9136a32f0d88d71794b4318e567e9ac96a93","note":""},"sets":{"made":1798777593308,"list":[{"id":"my8asx4u14oaz","title":"Frums - Gone In The Morning","h":"1g8v0abphmpla","v":11,"parts":[{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p1.bin","size":1048576,"sha":"bd08506543b169f5f704c772e8c7f6f961b92322afbfbf7c330626e85fcb306c"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p2.bin","size":1048576,"sha":"39a1ab5d450d8bd4331b12695394bb58060020cdc681a049ae135a3e7a30cb18"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p3.bin","size":1048576,"sha":"13a038826faefbeaed80f7e758fa6f60a775ea43c78fbe3c8e8ef93cb110c00f"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p4-2.bin","size":1048576,"sha":"e2f9cee658c550897541cb0f043932191f0ae75449da7226bf6f9a88b74b5097"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p5.bin","size":1048576,"sha":"bdaf5e39ea5d43ba47f0043f6c967f858e9fd9219bf014a926e604e1bf795b7c"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p6.bin","size":200895,"sha":"c8e482a4bcae16f74d9f7ee994ac0a15ab5001e4023390d288a06642f5d21eed"}]},{"id":"mya9hae894iqz","title":"Frums - Metal","h":"6fylml1deynw4","v":10,"parts":[{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p1.bin","size":1048576,"sha":"9433b59c43b68a5459b60e016afeadd4661259448e4a33fb43652f303f65ac5c"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p2.bin","size":1048576,"sha":"56a8c997722b5c1e9e49885fca428f7e45af718ab748ea6e2da0e1206df447e5"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p3.bin","size":1048576,"sha":"4d5bf89bfb2d3fae88a104467141f16f77181b0be18e8d9ea7d207e86c65f376"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p4.bin","size":1048576,"sha":"5bf1ac143824a77c9b4c1fa5f6c49d05b88010803743e64e53a9d7956402e715"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p5.bin","size":1048576,"sha":"a6dcaa17ce1cac79ca9354e83583e7285489523c97a034ca24157401682869e3"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p6.bin","size":1048576,"sha":"1b6d65d4bf9c4642bcdd0e39502f09c1761ec6d80e77c745ef446de0b94f6dc2"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p7.bin","size":1048576,"sha":"46d555162a3c8599edaf7dd8a355981b35f5c29cbde0597e79700de1f1c54e8f"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p8.bin","size":1048576,"sha":"2e2490e437398f41438c00650a2646345c33cd58f9296211cdd77a2b817bfa20"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p9.bin","size":1048576,"sha":"23f5f306c0618e24c62908c2c965d28f96e4b6dc6f9bdf3c7a3be0a3ad8c112f"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p10.bin","size":1048576,"sha":"28c8d9974ac387c4b06f18a950c9badc25e9ac1526ff69c904c2f8130de4a8eb"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p11.bin","size":1048576,"sha":"14979df160ca1d941c3c39094e3d5aeb473f06be452bacb432281ea12467a8a2"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p12.bin","size":1048576,"sha":"a0998679866619e59e5d83f1b20ec2f9bfd8b345c2d3fd40677a89237d52c2cc"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p13.bin","size":1048576,"sha":"79ff4a421b31208cc67392441e1f85674173ecf47ea381cafd393aec1af22386"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p14.bin","size":1048576,"sha":"a00ab5e953be3a519b78fcc28186d761dcdd2a4b267d31077c4c06e2fc50fc12"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p15.bin","size":558456,"sha":"2018878483711630eadc9b910fb2c765de2457949ea309b58fe893967c05c029"}]},{"id":"my57sgple1mjz","title":"Frums - Stochatstic","h":"g0voga1x239ff","v":11,"parts":[{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p1.bin","size":1048576,"sha":"3b18873a5b82a272e17287de2a8c962947da7b18b00e3ee3c2ccd4a7c5a04d13"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p2.bin","size":1048576,"sha":"2e2bbf224f88dd51773d7276dc131e33c90a4d16c8a187ae08fda3e62c9e2450"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p3.bin","size":1048576,"sha":"222785d0f4d7f9c194c4d8f9875569c1cb50badbb4f13cfdb80291521f7a7dc6"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p4.bin","size":1048576,"sha":"d94dfa1d91b59980b4b60659d4cc967e7fe80229d78a2c9d0f987feefbe16baf"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p5.bin","size":1048576,"sha":"b8018241cbf456cd4869ca20a5696ea836ff78731550d19e29819d44bb8587fe"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p6-5.bin","size":1048576,"sha":"dc3e8a24d2c698b85024b362e9745f649f4d5d6ef43c29068d7972fbf30f4d6a"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p7.bin","size":1048576,"sha":"bd5163966e1768ccbe95dfe7abc245dad7ffbd306b48e4d407be5980f7a99c82"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p8.bin","size":1048576,"sha":"a03b55a9f9585f2b94693b1fa8f3d767742583209f8792b30e35980cef8b235a"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p9.bin","size":1048576,"sha":"d702da665a1f27935b918d91266d6a46ec1a2eff7fafa78d579624b0dd64b83b"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p10.bin","size":1048576,"sha":"4890a68824282df0ee6a7e52a50afe3831391f42ae3c81613cca3503dc4ea359"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p11.bin","size":81485,"sha":"476f608d6a2d375d9a0573f2d26be0c2e07ba5d5b5cc13c90e6aaba714e455fe"}]},{"id":"my9pdmv5fl3rw","title":"Frums - Rosebud Ravine","h":"13ibh641tlfoyw","v":10,"parts":[{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798614099885/level-my9pdmv5fl3rw-p1.bin","size":1048576,"sha":"3c1e2818d6ff02b95a00598118a6cac97ec1421db2eabd5e4fc8d7efc9d94965"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798614099885/level-my9pdmv5fl3rw-p2-5.bin","size":1048576,"sha":"25f39d4387b6ebbff4efe22160c69eb43749312ebf1c11d3ca9c64a30d1670d8"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616686615/level-my9pdmv5fl3rw-p3.bin","size":1048576,"sha":"b010d762be6da958bed60d64a15fd158055cce6ca4c8d1cf029ea7184cfa175c"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my9pdmv5fl3rw-p4.bin","size":738038,"sha":"25c2d427fd6969de2f6f71e3ed70b0000a6b0a1dc96b683ee23dc8ffa20a38f1"}]},{"id":"my7rajmimsxyh","title":"Frums - EndleSSStation","h":"sz3sy3118ulkz","v":11,"parts":[{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p1.bin","size":1048576,"sha":"be56cb1379209a6a908abac8b39fe688dc987885b9c2d64fc36cef9d06132bd4"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p2.bin","size":1048576,"sha":"830c3e3e65c330983fed5596587fc2768faa8b79b7c6acba2cbfa5a5ea0fde50"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p3.bin","size":1048576,"sha":"cd4a6c67b6eaf9e0ee1f88b4d4858bc6f3312304d43eca8a600dcc06f6d17b2d"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p4.bin","size":1048576,"sha":"988edcd283de6266ecac12796a7e560e09e2c87ec98c2191496ea6365dc0e755"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p5.bin","size":1048576,"sha":"cdc74f33f6ab0226e4c806d274f6a0fc957e4e9bcf0250450c1d8a9bb52c8de6"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p6.bin","size":1048576,"sha":"c4986008aa19a3d3743e9bdc8e53b91428a2f29ece384ab9d5059e9f00d2e2e0"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p7.bin","size":1048576,"sha":"8f5ea41770ab373cf4406ae63be686ee5c35e933abbf3eb12f0edbfd6a9b757c"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p8.bin","size":106873,"sha":"dfa781838701d3fc22293ca8754df520b34f6cd3bce71565708046c9406b2c7d"}]},{"id":"my6q8g9on45nc","title":"GD52 - Bee.","h":"hi18twqutga8","v":11,"parts":[{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p1.bin","size":1048576,"sha":"9508d28f5c16d47b52dbe1b333cf3396ac2da43043163543227ca1bd086a97c2"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p2.bin","size":1048576,"sha":"4991291b7bd7cbec7f6ed61b07a3b11c36f37fcf1305b5adc795e7f4b59a32af"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p3.bin","size":1048576,"sha":"3aa19dbb13df1e88070e482d8b87051b8bf1e2068fcc9496225cc2644969b1df"},{"url":"https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p4.bin","size":757890,"sha":"bfcbbcc1c57b730f56bbfe03571db27ec6aeb7efcf695d3f61790a87f51584be"}]}],"past":{},"note":""},"box":"https://ice-and-fire-mailbox.ice-and-fire-61f9o1.workers.dev"}
+{
+ "levels": {
+  "made": 1798465653833,
+  "list": [
+   {
+    "id": "my57sgple1mjz",
+    "title": "Stochatstic",
+    "h": "1ih46ishz2uz",
+    "v": 10
+   },
+   {
+    "id": "my6q8g9on45nc",
+    "title": "Bee.",
+    "h": "1k603ye8errsx",
+    "v": 10
+   }
+  ],
+  "past": {},
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798465665112/levels.zip",
+  "size": 14484453,
+  "sha": "7e7a4673c6b9bf8e00919456e262f40cec11dbecb6f5da87324637284e9f39cc",
+  "note": "Let's go, release!"
+ },
+ "app": {
+  "code": 144,
+  "name": "15.4",
+  "whats": [
+   [
+    "15.4",
+    [
+     "Setting up the mailbox keeps checking by itself, and says what it is waiting for"
+    ]
+   ],
+   [
+    "15.3",
+    [
+     "Send it in: put one of your levels forward from its menu in the lobby. The cat rates it, and you get an answer",
+     "The bell shows what became of the levels you sent"
+    ]
+   ],
+   [
+    "15.2",
+    [
+     "Path tiles and dead ends are gone. Levels that had them keep their main track",
+     "Leaving the app and coming back no longer shows a blank editor",
+     "Opening the app no longer flashes your last level before the lobby"
+    ]
+   ],
+   [
+    "14.2",
+    [
+     "Spam tiles: reach the taps before the beats run out, and go past it if you can. Then hands off, a rest, and a countdown to the next tile. You choose the taps, the time, the rest and the countdown. It is in Track"
+    ]
+   ],
+   [
+    "14.1",
+    [
+     "Black planets, with a white outline and a white trail. They are at the bottom of the lobby’s color floor"
+    ]
+   ],
+   [
+    "14.0",
+    [
+     "Make the lobby your own: the color behind it, the color of its tiles, and the background dots with everything they can do in a level, like moving with the beat or the bass of the lobby music. Press the gem in the lobby"
+    ]
+   ],
+   [
+    "13.9",
+    [
+     "A new app icon: two orbs going around each other on black"
+    ]
+   ],
+   [
+    "13.8",
+    [
+     "While you watch, the speed button opens a slider, 10% to 200%, and the new speed starts right where you are instead of from the beginning"
+    ]
+   ],
+   [
+    "13.7",
+    [
+     "The background dots can shift by one space on the beat or the bar, in an order you choose or at random, and turn by 90, 180, 360 or any number of degrees: each dot, the whole grid, or both. Pick a curve for how smooth it is"
+    ]
+   ],
+   [
+    "13.6",
+    [
+     "You can see the hits per second while a level plays. Turn it on in Settings, Playing"
+    ]
+   ],
+   [
+    "13.5",
+    [
+     "The background dots can move with the music: on the beat, or when the bass hits in the song. As a wave too. It is in Effects, Background dots"
+    ]
+   ],
+   [
+    "13.4",
+    [
+     "Twirls are red or blue: red when the turn after it is less than 180 degrees, so the next tap comes quickly, and blue otherwise",
+     "Fixed: background dots fading off and on while a level plays, whenever the camera zoomed"
+    ]
+   ],
+   [
+    "13.3",
+    [
+     "The planets are one plain color with a black outline, and rainbow is an orb that changes color. Trails are the way they were",
+     "New in Settings, Playing: turn the planet trail off, and Delete shader cache"
+    ]
+   ],
+   [
+    "13.0",
+    [
+     "You can hide the little event tabs on tiles while a level plays, like the 2x on speed changes. It is in Settings, Playing"
+    ]
+   ],
+   [
+    "12.9",
+    [
+     "Cinematic camera, in Effect: it follows, looks ahead, turns and zooms by itself, in three styles. Your own cameras still take over where you place them"
+    ]
+   ],
+   [
+    "12.8",
+    [
+     "Fury trail, a new effect: jagged streaks in your track’s own colors stream off it, opposite to where the camera goes. A fast camera makes them long, a still one makes none"
+    ]
+   ],
+   [
+    "12.7",
+    [
+     "In the lobby’s color room, the planet that lands on a color takes it. Step on both tiles of a color to change both planets"
+    ]
+   ],
+   [
+    "12.6",
+    [
+     "The cat rater takes five looks at a level now: speed, stamina, patterns, reading and nerves, drawn on one chart",
+     "The cat explains the hardest part: what happens in it, why it is hard, and how to get through it. In the editor, press Why? in its bubble"
+    ]
+   ],
+   [
+    "12.5",
+    [
+     "Hit sounds: 17 to choose from, for one tile, from a tile on, or the whole level, in the Track tab. A multi-tap can sound on every tap",
+     "Rainbow, fire and frost planets, and two tiles of each color in the lobby so they are easier to land on",
+     "Fixed: planets drew a full circle after some multi-taps, and jumped when starting on one"
+    ]
+   ],
+   [
+    "12.4",
+    [
+     "Multi-taps sit straight, however many taps they need"
+    ]
+   ],
+   [
+    "12.3",
+    [
+     "Multi-tap opens its menu right away, and a tile can need up to 30 taps. From 5 on, you have until the next tile to get them all in"
+    ]
+   ],
+   [
+    "12.2",
+    [
+     "Time signatures can start late, a number of beats after their tile",
+     "Multi-tap colors: press Multi-tap again on one to follow the track’s color, or color them all by how many taps they need"
+    ]
+   ],
+   [
+    "12.1",
+    [
+     "Stand right below a level in the lobby to hear its song, from around its hardest part"
+    ]
+   ],
+   [
+    "12.0",
+    [
+     "A cleaner editor: every tab fits, buttons that a tab doesn’t need step aside, and Track has room to breathe",
+     "A short menu, with Files and Settings on pages of their own. Look and sound is in Settings now",
+     "Hide parts, in the menu: put any part of the editor out of sight to see more of the level"
+    ]
+   ],
+   [
+    "11.9",
+    [
+     "With the settings of Position track or Move track open, dragging the level moves your view, and two fingers zoom. Dragging moves the track, in the menu, brings the old way back"
+    ]
+   ],
+   [
+    "11.8",
+    [
+     "Sliders in the background maker no longer open the keyboard. Tap right on the number to type one"
+    ]
+   ],
+   [
+    "11.7",
+    [
+     "Lessons light up exactly what to touch at every step, and scroll to it for you"
+    ]
+   ],
+   [
+    "11.6",
+    [
+     "Moving backgrounds: make your own with patterns, strokes, words, numbers, tunnels, drawings and more, with movements on the beat, groups and a full timeline",
+     "A path in the lobby for your background projects, starting with Create new, and short lessons that teach you to animate",
+     "Put a background on any tile of a level, or bring in a picture, GIF or video from your phone",
+     "Share a background project as one file"
+    ]
+   ],
+   [
+    "11.5",
+    [
+     "Animation speed in tile beats, song beats or whole bars, following your time signature and its BPM",
+     "Play on beats of the bar: colors, tile animations, effects, cameras and moves can play on just the beats you pick"
+    ]
+   ],
+   [
+    "11.4",
+    [
+     "Until this tile: anything can already be on before you get to a tile, like tiles that stay invisible until then",
+     "Start on your tap: an effect, camera or move can begin the moment you land on its tile",
+     "Position track: from here on, only this tile, or the whole level",
+     "Set or Multiply: a new effect, zoom or dots can use its own numbers, or times what is there already",
+     "Dots spin and drift at the song’s own speed, so they no longer double when a tile’s speed does",
+     "Tile look: My own, with outline, glow, gradient, see-through fill and 12 textures",
+     "Change the order of what is on a tile",
+     "Turn off: stop one effect or animation that is still going, on any tile",
+     "Start fresh: a new effect can start over instead of blending into the one before"
+    ]
+   ],
+   [
+    "11.3",
+    [
+     "Bloom runs lighter",
+     "Speed check, in Look and sound: times the effects on your own device",
+     "A color picker of our own: any color, with red, green and blue from 0 to 255"
+    ]
+   ],
+   [
+    "11.2",
+    [
+     "The Track tab has everything for tracks now: position, moves, looks, color and how tiles appear and disappear",
+     "Tile animations: Glide, Rise, Drift, From afar, Wave, Feather and Soft fade, or make your own step by step",
+     "Track color: gradient, rainbow, pulse, strobe, wave and more",
+     "Duration or Endless for effects, cameras, moves, dots, looks and colors, and a tag on the tile where it ends",
+     "Two of the same effect that overlap now each end on their own",
+     "Reduce flashing, in Look and sound"
+    ]
+   ],
+   [
+    "11.1",
+    [
+     "Background dots: Depth pushes the whole pattern back, so it looks further away"
+    ]
+   ],
+   [
+    "11.0",
+    [
+     "The dotted line between separated tracks lies over the tiles now, and turns dark or light to stand out from them"
+    ]
+   ],
+   [
+    "10.9",
+    [
+     "A faint dotted line shows where the path goes on when Position Track separates it"
+    ]
+   ],
+   [
+    "10.8",
+    [
+     "Background dots: choose their shape, color, size, amount, spread, parallax, rotation and more. Effects tab, Add an effect",
+     "Accents: a second color or shape for some of the dots, at random"
+    ]
+   ],
+   [
+    "10.7",
+    [
+     "Levels without heavy effects stay sharp. 10.6 could make them blurry on tablets for no good reason"
+    ]
+   ],
+   [
+    "10.6",
+    [
+     "Effects run far lighter on slower phones and tablets, and none are left out",
+     "A heavy part no longer leaves the rest of the level slow"
+    ]
+   ],
+   [
+    "10.5",
+    [
+     "New effect: Blackout. At 100% the whole level goes black and stays that way, on the last tile too",
+     "Flash: choose how long it lasts before it fades, or let it never fade",
+     "Darker and Color wash cover everything at 100%"
+    ]
+   ],
+   [
+    "10.4",
+    [
+     "Presets: Combine makes several into one, in the order you tap them",
+     "Presets: change many at once, like how late they start. Tap Change, then Several"
+    ]
+   ],
+   [
+    "10.3",
+    [
+     "Presets: long names fit on their buttons"
+    ]
+   ],
+   [
+    "10.2",
+    [
+     "Presets that use the same effect, or both move the camera, can be on one tile together"
+    ]
+   ],
+   [
+    "10.1",
+    [
+     "Effects are much lighter on phones, above all old TV, VHS, night vision and film grain",
+     "Camera and effect tiles have icons, on the tiles and on the timeline, and a list on the Effects page takes you to any of them",
+     "Camera feel: one move for each landing, from smooth to sharp, with a curve of your choice",
+     "The tile a camera stays on is ringed, and you can tap a tile to choose it",
+     "Tap preview, in the menu: tap a tile, shape or text to see its effects and moves play",
+     "New effect: Black sobel, where only the edges light up",
+     "Turning goes in steps of 5 degrees"
+    ]
+   ],
+   [
+    "10.0",
+    [
+     "Camera follow: choose what the camera follows, how fast, in which direction and how far it looks ahead, or lock it on. It can also go to a tile, back to the start, or stay where it is",
+     "Camera settings play with the planets while you change them, and on the start tile they set how the level begins"
+    ]
+   ],
+   [
+    "9.9",
+    [
+     "Presets: save any tile’s settings, like a track move, an effect, a speed or a position, and put them on one tile or many with a tap",
+     "Hit sound volume, in the menu under Look and sound",
+     "The Tap in tab is gone"
+    ]
+   ],
+   [
+    "9.8",
+    [
+     "Effects: camera moves, flash, shake, bloom, color filters, VHS, weather and more, each starting on the tile you pick",
+     "Shapes and text to decorate with, that you can drag, size, turn and give parallax",
+     "Layers: put any tile, shape or text on a layer of its own, reorder them, and give one layer its own effects",
+     "Move anything over time: shapes, text, tiles and whole layers",
+     "Tile looks: minimal, neon, inverted and gem",
+     "Lobby: no more swiping, 2x or editor tile. A slipping thumb can’t undo your step, and tapping on into an edge no longer sends you up or down",
+     "Pause while you watch a level, and go on from the same spot",
+     "Sound: less crackle when a hit lands on loud music, and no click when the song stops or starts",
+     "Lobby music: Tap along lines the planets up with your own song"
+    ]
+   ],
+   [
+    "9.7",
+    [
+     "Tap early, and the next planet sets off from just as far back, so it lines up right on the beat instead of waiting",
+     "Lobby: tapping in time keeps you going straight, also when your taps are a bit early or late, at normal speed and at 2x",
+     "Lobby music: Tap along lines the planets up with your own song",
+     "The 60°, 120° and 180° tiles follow the way your tile faces, and never add twirls"
+    ]
+   ],
+   [
+    "9.6",
+    [
+     "Quick tiles for 60°, 120° and 180° in the Direction tab, where Add and Change used to be",
+     "The 2 tap button took the place of Loop a part"
+    ]
+   ],
+   [
+    "9.5",
+    [
+     "Edit Together: a short drop in the Wi-Fi no longer throws you out, and New level works again after a session",
+     "Edit Together: Rejoin at the top of the lobby takes you back into the level you were invited to, also after closing the game",
+     "Edit Together: a Leave button for whoever was invited, and Ask for a copy in their menu. The host allows it or not, and a copy is always a remix with credit",
+     "Editing one of your own levels works while you’re in someone’s session",
+     "Quick tiles for 60° and 120°",
+     "Watch and Play it go up to 200% speed",
+     "Playing from the last tile starts one tile before it",
+     "All official levels are open from the start",
+     "Official levels can be copied to your own levels with the PIN, and one of your own can take the place of an official one"
+    ]
+   ],
+   [
+    "9.4",
+    [
+     "Publishing keeps trying by itself when GitHub is having trouble"
+    ]
+   ],
+   [
+    "9.3",
+    [
+     "Updates are much smaller: the app is under 1 MB, and only levels that changed are downloaded"
+    ]
+   ],
+   [
+    "9.2",
+    [
+     "Lobby: Official, Featured and Custom buttons take you straight to that path",
+     "Lobby: on a path, the arrows hop from level to level. Left from the first one goes back to the middle",
+     "Lobby: a home button to get back to the middle from anywhere",
+     "Edit Together: whoever has control keeps it, even while the host is off playing or editing something else"
+    ]
+   ],
+   [
+    "9.1",
+    [
+     "Edit Together: whoever was invited can ask for control, once a minute, and the host answers with Give or Not now",
+     "Spectate: tap a reaction and it pops up for the player: thumbs up, so close, laughing, pensive, worried or tada",
+     "Edit Together: pressing Save on the invited side sends the host a small reminder to save",
+     "The bar that shows who is editing is smaller"
+    ]
+   ],
+   [
+    "9.0",
+    [
+     "If the official levels ended up loose in your editor, they go back to their place on the path, and that can’t happen the same way again",
+     "Spectate: watch someone nearby play, with the song right where it is for them. It’s in the level’s menu, and in the editor while you edit together",
+     "The cat can mark the hardest part of your level while you edit, and tell you if it’s too hard for the rest. It’s in Look and sound"
+    ]
+   ],
+   [
+    "8.9",
+    [
+     "Level history only shows your own levels, without the official ones and without every tutorial"
+    ]
+   ],
+   [
+    "8.8",
+    [
+     "Edit together: host a level, open it in the editor, and invite someone from the menu",
+     "One person edits and the other can playtest from any tile, and you see each other the whole time",
+     "Allow copying lets someone make a remix, which always credits the original"
+    ]
+   ],
+   [
+    "8.7",
+    [
+     "Host one of your own levels: on the same Wi-Fi, others can join and play it with you",
+     "Hosted levels stand on their own strip, up from the middle of the lobby floor",
+     "Playing on the same spot, the other player’s planets are hidden",
+     "You can leave the update page while it downloads, and it waits until you’ve saved"
+    ]
+   ],
+   [
+    "8.6",
+    [
+     "Nearby: the others’ planets take turns again when they walk, just like yours"
+    ]
+   ],
+   [
+    "8.5",
+    [
+     "Nearby: play official levels together. You see each other’s planets in the level, fainter the closer they are",
+     "Join: when someone is in an official level, open its menu to start right where they are",
+     "A tag on the level’s picture shows who is in it and how far they are"
+    ]
+   ],
+   [
+    "8.4",
+    [
+     "Nearby: you can follow each other everywhere in the lobby. On the level paths they turn see-through, and a marker shows where they are when they’re off the screen",
+     "The color room can always be seen from the lobby floor"
+    ]
+   ],
+   [
+    "8.3",
+    [
+     "Nearby: see each other in the lobby when you’re on the same Wi-Fi. Step on the pink tile to turn it on",
+     "A color room for your planets, down the path from the lobby floor"
+    ]
+   ],
+   [
+    "8.2",
+    [
+     "Updates now arrive in the game. When the bell has a dot, tap it and press Update",
+     "Every official level has a version number, starting at v1.0",
+     "A What’s new button next to the bell, with everything each update added"
+    ]
+   ],
+   [
+    "7.8",
+    [
+     "The first official levels, Stochatstic and Bee., each with its own tutorials"
+    ]
+   ],
+   [
+    "7.7",
+    [
+     "Three paths in the lobby: official levels on top, featured in the middle, your own at the bottom"
+    ]
+   ],
+   [
+    "7.6",
+    [
+     "Your best run shows on each level, and skulls mark where you keep dying",
+     "Loop a part to practice it, or let it build up speed",
+     "A tile that takes you straight to the hardest part of a level"
+    ]
+   ]
+  ],
+  "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798793519666/game-15.4.apk",
+  "size": 660251,
+  "sha": "5f20476a951e20148d5cf0e868dd127fd6acecf197f2ce9f2067bd956d17519c",
+  "note": ""
+ },
+ "sets": {
+  "made": 1798777593308,
+  "list": [
+   {
+    "id": "my8asx4u14oaz",
+    "title": "Frums - Gone In The Morning",
+    "h": "1g8v0abphmpla",
+    "v": 11,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p1.bin",
+      "size": 1048576,
+      "sha": "bd08506543b169f5f704c772e8c7f6f961b92322afbfbf7c330626e85fcb306c"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p2.bin",
+      "size": 1048576,
+      "sha": "39a1ab5d450d8bd4331b12695394bb58060020cdc681a049ae135a3e7a30cb18"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p3.bin",
+      "size": 1048576,
+      "sha": "13a038826faefbeaed80f7e758fa6f60a775ea43c78fbe3c8e8ef93cb110c00f"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p4-2.bin",
+      "size": 1048576,
+      "sha": "e2f9cee658c550897541cb0f043932191f0ae75449da7226bf6f9a88b74b5097"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p5.bin",
+      "size": 1048576,
+      "sha": "bdaf5e39ea5d43ba47f0043f6c967f858e9fd9219bf014a926e604e1bf795b7c"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my8asx4u14oaz-p6.bin",
+      "size": 200895,
+      "sha": "c8e482a4bcae16f74d9f7ee994ac0a15ab5001e4023390d288a06642f5d21eed"
+     }
+    ]
+   },
+   {
+    "id": "mya9hae894iqz",
+    "title": "Frums - Metal",
+    "h": "6fylml1deynw4",
+    "v": 10,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p1.bin",
+      "size": 1048576,
+      "sha": "9433b59c43b68a5459b60e016afeadd4661259448e4a33fb43652f303f65ac5c"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p2.bin",
+      "size": 1048576,
+      "sha": "56a8c997722b5c1e9e49885fca428f7e45af718ab748ea6e2da0e1206df447e5"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p3.bin",
+      "size": 1048576,
+      "sha": "4d5bf89bfb2d3fae88a104467141f16f77181b0be18e8d9ea7d207e86c65f376"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p4.bin",
+      "size": 1048576,
+      "sha": "5bf1ac143824a77c9b4c1fa5f6c49d05b88010803743e64e53a9d7956402e715"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p5.bin",
+      "size": 1048576,
+      "sha": "a6dcaa17ce1cac79ca9354e83583e7285489523c97a034ca24157401682869e3"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p6.bin",
+      "size": 1048576,
+      "sha": "1b6d65d4bf9c4642bcdd0e39502f09c1761ec6d80e77c745ef446de0b94f6dc2"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p7.bin",
+      "size": 1048576,
+      "sha": "46d555162a3c8599edaf7dd8a355981b35f5c29cbde0597e79700de1f1c54e8f"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p8.bin",
+      "size": 1048576,
+      "sha": "2e2490e437398f41438c00650a2646345c33cd58f9296211cdd77a2b817bfa20"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p9.bin",
+      "size": 1048576,
+      "sha": "23f5f306c0618e24c62908c2c965d28f96e4b6dc6f9bdf3c7a3be0a3ad8c112f"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p10.bin",
+      "size": 1048576,
+      "sha": "28c8d9974ac387c4b06f18a950c9badc25e9ac1526ff69c904c2f8130de4a8eb"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p11.bin",
+      "size": 1048576,
+      "sha": "14979df160ca1d941c3c39094e3d5aeb473f06be452bacb432281ea12467a8a2"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p12.bin",
+      "size": 1048576,
+      "sha": "a0998679866619e59e5d83f1b20ec2f9bfd8b345c2d3fd40677a89237d52c2cc"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p13.bin",
+      "size": 1048576,
+      "sha": "79ff4a421b31208cc67392441e1f85674173ecf47ea381cafd393aec1af22386"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p14.bin",
+      "size": 1048576,
+      "sha": "a00ab5e953be3a519b78fcc28186d761dcdd2a4b267d31077c4c06e2fc50fc12"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798777597551/level-mya9hae894iqz-p15.bin",
+      "size": 558456,
+      "sha": "2018878483711630eadc9b910fb2c765de2457949ea309b58fe893967c05c029"
+     }
+    ]
+   },
+   {
+    "id": "my57sgple1mjz",
+    "title": "Frums - Stochatstic",
+    "h": "g0voga1x239ff",
+    "v": 11,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p1.bin",
+      "size": 1048576,
+      "sha": "3b18873a5b82a272e17287de2a8c962947da7b18b00e3ee3c2ccd4a7c5a04d13"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p2.bin",
+      "size": 1048576,
+      "sha": "2e2bbf224f88dd51773d7276dc131e33c90a4d16c8a187ae08fda3e62c9e2450"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p3.bin",
+      "size": 1048576,
+      "sha": "222785d0f4d7f9c194c4d8f9875569c1cb50badbb4f13cfdb80291521f7a7dc6"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p4.bin",
+      "size": 1048576,
+      "sha": "d94dfa1d91b59980b4b60659d4cc967e7fe80229d78a2c9d0f987feefbe16baf"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my57sgple1mjz-p5.bin",
+      "size": 1048576,
+      "sha": "b8018241cbf456cd4869ca20a5696ea836ff78731550d19e29819d44bb8587fe"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p6-5.bin",
+      "size": 1048576,
+      "sha": "dc3e8a24d2c698b85024b362e9745f649f4d5d6ef43c29068d7972fbf30f4d6a"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p7.bin",
+      "size": 1048576,
+      "sha": "bd5163966e1768ccbe95dfe7abc245dad7ffbd306b48e4d407be5980f7a99c82"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p8.bin",
+      "size": 1048576,
+      "sha": "a03b55a9f9585f2b94693b1fa8f3d767742583209f8792b30e35980cef8b235a"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p9.bin",
+      "size": 1048576,
+      "sha": "d702da665a1f27935b918d91266d6a46ec1a2eff7fafa78d579624b0dd64b83b"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p10.bin",
+      "size": 1048576,
+      "sha": "4890a68824282df0ee6a7e52a50afe3831391f42ae3c81613cca3503dc4ea359"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my57sgple1mjz-p11.bin",
+      "size": 81485,
+      "sha": "476f608d6a2d375d9a0573f2d26be0c2e07ba5d5b5cc13c90e6aaba714e455fe"
+     }
+    ]
+   },
+   {
+    "id": "my9pdmv5fl3rw",
+    "title": "Frums - Rosebud Ravine",
+    "h": "13ibh641tlfoyw",
+    "v": 10,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798614099885/level-my9pdmv5fl3rw-p1.bin",
+      "size": 1048576,
+      "sha": "3c1e2818d6ff02b95a00598118a6cac97ec1421db2eabd5e4fc8d7efc9d94965"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798614099885/level-my9pdmv5fl3rw-p2-5.bin",
+      "size": 1048576,
+      "sha": "25f39d4387b6ebbff4efe22160c69eb43749312ebf1c11d3ca9c64a30d1670d8"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616686615/level-my9pdmv5fl3rw-p3.bin",
+      "size": 1048576,
+      "sha": "b010d762be6da958bed60d64a15fd158055cce6ca4c8d1cf029ea7184cfa175c"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798616826164/level-my9pdmv5fl3rw-p4.bin",
+      "size": 738038,
+      "sha": "25c2d427fd6969de2f6f71e3ed70b0000a6b0a1dc96b683ee23dc8ffa20a38f1"
+     }
+    ]
+   },
+   {
+    "id": "my7rajmimsxyh",
+    "title": "Frums - EndleSSStation",
+    "h": "sz3sy3118ulkz",
+    "v": 11,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p1.bin",
+      "size": 1048576,
+      "sha": "be56cb1379209a6a908abac8b39fe688dc987885b9c2d64fc36cef9d06132bd4"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p2.bin",
+      "size": 1048576,
+      "sha": "830c3e3e65c330983fed5596587fc2768faa8b79b7c6acba2cbfa5a5ea0fde50"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p3.bin",
+      "size": 1048576,
+      "sha": "cd4a6c67b6eaf9e0ee1f88b4d4858bc6f3312304d43eca8a600dcc06f6d17b2d"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p4.bin",
+      "size": 1048576,
+      "sha": "988edcd283de6266ecac12796a7e560e09e2c87ec98c2191496ea6365dc0e755"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p5.bin",
+      "size": 1048576,
+      "sha": "cdc74f33f6ab0226e4c806d274f6a0fc957e4e9bcf0250450c1d8a9bb52c8de6"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p6.bin",
+      "size": 1048576,
+      "sha": "c4986008aa19a3d3743e9bdc8e53b91428a2f29ece384ab9d5059e9f00d2e2e0"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p7.bin",
+      "size": 1048576,
+      "sha": "8f5ea41770ab373cf4406ae63be686ee5c35e933abbf3eb12f0edbfd6a9b757c"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my7rajmimsxyh-p8.bin",
+      "size": 106873,
+      "sha": "dfa781838701d3fc22293ca8754df520b34f6cd3bce71565708046c9406b2c7d"
+     }
+    ]
+   },
+   {
+    "id": "my6q8g9on45nc",
+    "title": "GD52 - Bee.",
+    "h": "hi18twqutga8",
+    "v": 11,
+    "parts": [
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p1.bin",
+      "size": 1048576,
+      "sha": "9508d28f5c16d47b52dbe1b333cf3396ac2da43043163543227ca1bd086a97c2"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p2.bin",
+      "size": 1048576,
+      "sha": "4991291b7bd7cbec7f6ed61b07a3b11c36f37fcf1305b5adc795e7f4b59a32af"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p3.bin",
+      "size": 1048576,
+      "sha": "3aa19dbb13df1e88070e482d8b87051b8bf1e2068fcc9496225cc2644969b1df"
+     },
+     {
+      "url": "https://github.com/SeoulXD/dance-of-ice-and-fire/releases/download/v1798617641991/level-my6q8g9on45nc-p4.bin",
+      "size": 757890,
+      "sha": "bfcbbcc1c57b730f56bbfe03571db27ec6aeb7efcf695d3f61790a87f51584be"
+     }
+    ]
+   }
+  ],
+  "past": {},
+  "note": ""
+ },
+ "box": "https://ice-and-fire-mailbox.ice-and-fire-61f9o1.workers.dev"
+}
